@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="rps.css" />
+  </head>
+  <body>
+    <p class="name">Rock Paper Scissors</p>
+
+    <button class="move-btn" onclick="playGame('rock')">
+      <img class="move-img" src="images/rock-emoji.png" />
+    </button>
+
+    <button class="move-btn" onclick="playGame('paper')">
+      <img class="move-img" src="images/paper-emoji.png" />
+    </button>
+
+    <button class="move-btn" onclick="playGame('scissors')">
+      <img class="move-img" src="images/scissors-emoji.png" />
+    </button>
+
+    <p class="js-result result"></p>
+    <p class="js-moves moves"></p>
+    <p class="js-score score"></p>
+
+    <button class="reset-score-btn" onclick="resetScore()">
+      Reset Score
+    </button>
+
+    <script src="rps.js"></script>
+  </body>
+</html>
